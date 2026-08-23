@@ -1,0 +1,2 @@
+.app-notice { position: fixed; z-index: 9999; right: 22px; bottom: 22px; max-width: min(420px, calc(100vw - 44px)); border: 1px solid #5b72d8; border-radius: 13px; background: #17213a; color: #edf2ff; padding: 14px 18px; font-size: .9rem; box-shadow: 0 15px 38px rgba(0, 0, 0, .38); animation: notice-enter .2s ease-out; }
+@keyframes notice-enter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }

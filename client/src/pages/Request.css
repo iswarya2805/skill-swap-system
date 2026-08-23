@@ -1,0 +1,375 @@
+@import "./Login.css";
+
+/* ===========================
+   Background
+=========================== */
+
+.requests-page{
+    min-height:calc(100vh - 150px);
+    background:url("../assets/images/Login_bg.png") center center/cover no-repeat;
+    position:relative;
+}
+
+.requests-page::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+}
+
+.requests-container{
+    position:relative;
+    z-index:2;
+    padding:50px 0;
+}
+
+/* ===========================
+   Page Heading
+=========================== */
+
+.requests-title{
+
+    color:#fff;
+
+    font-size:2.4rem;
+
+    font-weight:700;
+
+    margin-bottom:40px;
+
+}
+
+.section-title{
+
+    color:white;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   Glass Card
+=========================== */
+
+.request-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(22px);
+
+    -webkit-backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:18px;
+
+    padding:22px;
+
+    color:white;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+.request-card:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#4A90E2;
+
+}
+
+/* ===========================
+   Text
+=========================== */
+
+.request-name{
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.request-skill{
+
+    color:#ddd;
+
+    margin-bottom:12px;
+
+    font-size:16px;
+
+}
+
+.arrow{
+
+    color:#64b5ff;
+
+    font-weight:bold;
+
+}
+
+.request-message{
+
+    color:#d8d8d8;
+
+    margin-bottom:12px;
+
+}
+
+.request-status{
+
+    color:#fff;
+
+    font-weight:500;
+
+}
+
+.status{
+
+    margin-left:8px;
+
+    padding:4px 12px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* Pending */
+
+.status.pending{
+
+    background:#ffc10733;
+
+    color:#ffd54f;
+
+}
+
+/* Accepted */
+
+.status.accepted{
+
+    background:#28a74533;
+
+    color:#6df48e;
+
+}
+
+/* Rejected */
+
+.status.rejected{
+
+    background:#dc354533;
+
+    color:#ff8a8a;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.accept-btn{
+
+    border:none;
+
+    padding:10px 22px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(90deg,#4A90E2,#3399FF);
+
+    transition:.3s;
+
+    margin-right:10px;
+
+}
+
+.accept-btn:hover{
+
+    transform:translateY(-2px);
+
+    background:linear-gradient(90deg,#5BA3F5,#4EA3FF);
+
+}
+
+.reject-btn{
+
+    border:none;
+
+    padding:10px 22px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    transition:.3s;
+
+}
+
+.reject-btn:hover{
+
+    background:#dc3545;
+
+}
+
+
+
+.password-requirements {
+    display: none;
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    color: #e5e7eb;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.mb-4:focus-within .password-requirements {
+    display: block;
+}
+
+.password-requirements li.met {
+    color: #86efac;
+}
+
+.password-requirements span {
+    display: inline-block;
+    width: 1.1rem;
+    font-weight: 700;
+}
+
+.register-error {
+    display: block;
+    margin: 10px 0 0;
+    color: #fda4af;
+    font-size: 0.82rem;
+}
+
+.account-role {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    border: 0;
+    padding: 0;
+}
+
+.account-role legend {
+    margin-bottom: 6px;
+}
+
+.account-role label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #e5e7eb;
+    cursor: pointer;
+}
+
+.account-role input {
+    accent-color: #6d5dfc;
+}
+
+
+/* ============================= */
+/* PASSWORD SHOW / HIDE */
+/* ============================= */
+
+.password-input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-input {
+    padding-right: 65px !important;
+}
+
+.show-password-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #a5b4fc;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 2;
+}
+
+.show-password-btn:hover {
+    color: #ffffff;
+}
+
+.show-password-btn:focus {
+    outline: none;
+}
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width: 480px) {
+
+    .account-role {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .login-card {
+        margin: 12px;
+        padding: 24px 18px !important;
+    }
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .requests-title{
+        font-size:2rem;
+    }
+
+    .section-title{
+        margin-top:20px;
+    }
+
+    .request-card{
+        padding:18px;
+    }
+
+    .accept-btn,
+    .reject-btn{
+        width:100%;
+        margin-top:10px;
+    }
+
+}

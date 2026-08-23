@@ -1,0 +1,37 @@
+@import "./Login.css";
+
+.password-requirements {
+    display: none;
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    color: #e5e7eb;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.mb-4:focus-within .password-requirements {
+    display: block;
+}
+
+.password-requirements li.met {
+    color: #86efac;
+}
+
+.password-requirements span {
+    display: inline-block;
+    width: 1.1rem;
+    font-weight: 700;
+}
+
+.register-error { display: block; margin: 10px 0 0; color: #fda4af; font-size: .82rem; }
+
+.account-role { display: flex; gap: 18px; align-items: center; border: 0; padding: 0; }
+.account-role legend { margin-bottom: 6px; }
+.account-role label { display: flex; align-items: center; gap: 6px; color: #e5e7eb; cursor: pointer; }
+.account-role input { accent-color: #6d5dfc; }
+
+@media (max-width: 480px) {
+  .account-role { align-items: flex-start; flex-direction: column; gap: 9px; }
+  .login-card { margin: 12px; padding: 24px 18px !important; }
+}

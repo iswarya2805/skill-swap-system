@@ -1,0 +1,106 @@
+.sessions-page {
+  min-height: 80vh;
+  padding: 100px 20px;
+}
+
+.sessions-container {
+  max-width: 950px;
+  margin: auto;
+}
+
+.sessions-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sessions-heading h1 {
+  font-size: 42px;
+}
+
+.sessions-heading p {
+  color: #777;
+}
+
+.session-form {
+  background: white;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+  display: grid;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.session-form input,
+.session-form textarea {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-family: inherit;
+}
+
+.session-form textarea {
+  min-height: 100px;
+}
+
+.session-form button,
+.session-status button {
+  border: none;
+  background: #111;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.session-card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+.session-card p {
+  color: #777;
+}
+
+.session-card span {
+  display: inline-block;
+  margin-right: 15px;
+  color: #666;
+}
+
+.session-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.session-status strong {
+  text-transform: capitalize;
+}
+
+.empty-text {
+  text-align: center;
+  color: #777;
+}
+
+@media (max-width: 650px) {
+  .session-card {
+    flex-direction: column;
+  }
+
+  .session-status {
+    align-items: flex-start;
+  }
+}

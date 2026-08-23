@@ -1,0 +1,18 @@
+.how-page { min-height: calc(100vh - 150px); padding: 72px 16px 100px; background: radial-gradient(circle at top right, #152751 0, #07111f 42%, #050b14 100%); color: #fff; }
+.how-page section { padding: 0; }
+.how-hero { max-width: 680px; margin: 0 auto 50px; text-align: center; animation: how-fade-up .65s ease both; }
+.how-eyebrow { color: #7d90ff; font-size: .74rem; font-weight: 800; letter-spacing: .14em; }
+.how-hero h1 { margin: 10px 0; font-size: clamp(2.25rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -.04em; }
+.how-hero p { margin: 0; color: #b6c0d5; font-size: 1.05rem; }
+.how-timeline { position: relative; max-width: 780px; margin: auto; }
+.how-timeline::before { position: absolute; top: 28px; bottom: 28px; left: 28px; width: 2px; background: linear-gradient(#5d69ed, #2b8df2, transparent); content: ""; }
+.how-step { position: relative; display: grid; grid-template-columns: 56px 1fr 24px; align-items: center; gap: 22px; min-height: 105px; margin-bottom: 14px; padding: 20px 24px 20px 0; border: 1px solid rgba(151, 165, 202, .17); border-radius: 18px; background: rgba(20, 28, 45, .78); box-shadow: 0 12px 30px rgba(0, 0, 0, .18); opacity: 0; animation: how-fade-up .55s ease var(--step-delay) forwards; transition: transform .25s ease, border-color .25s ease, background .25s ease; }
+.how-step:hover { transform: translateX(7px); border-color: #6174ed; background: rgba(29, 41, 68, .9); }
+.how-step-number { z-index: 1; display: grid; width: 56px; height: 56px; place-items: center; border-radius: 50%; background: linear-gradient(135deg, #5b4ee9, #2c8ff0); box-shadow: 0 0 0 7px #11192b; color: #fff; font-size: .9rem; font-weight: 800; }
+.how-step-copy h2 { margin: 0 0 5px; color: #fff; font-size: 1.14rem; font-weight: 750; }
+.how-step-copy p { margin: 0; color: #b9c2d3; font-size: .92rem; }
+.how-step-arrow { color: #7191ff; font-size: 1.4rem; transition: transform .25s ease; }
+.how-step:hover .how-step-arrow { transform: translateY(4px); }
+.how-step:last-child .how-step-arrow { visibility: hidden; }
+@keyframes how-fade-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 600px) { .how-page { padding: 48px 14px 70px; } .how-hero { margin-bottom: 34px; } .how-timeline::before { left: 22px; } .how-step { grid-template-columns: 44px 1fr; gap: 17px; padding: 18px 17px 18px 0; } .how-step-number { width: 44px; height: 44px; font-size: .76rem; } .how-step-arrow { display: none; } .how-step-copy h2 { font-size: 1rem; } .how-step-copy p { font-size: .83rem; } }

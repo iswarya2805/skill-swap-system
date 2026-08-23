@@ -1,0 +1,97 @@
+.progress-page {
+  min-height: 80vh;
+  padding: 100px 20px;
+}
+
+.progress-container {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.progress-heading span {
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.progress-heading h1 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.progress-heading p {
+  color: #777;
+}
+
+.progress-main-card {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  margin-top: 40px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+.progress-number {
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 25px;
+}
+
+.progress-bar div {
+  height: 100%;
+  background: #111;
+  transition: width 0.5s;
+}
+
+.progress-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.progress-stats div {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+.progress-stats strong,
+.progress-stats span {
+  display: block;
+}
+
+.progress-stats strong {
+  font-size: 30px;
+}
+
+.progress-stats span {
+  color: #777;
+  margin-top: 5px;
+}
+
+.complete-swap {
+  margin-top: 30px;
+  border: none;
+  background: #111;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .progress-stats {
+    grid-template-columns: 1fr;
+  }
+}

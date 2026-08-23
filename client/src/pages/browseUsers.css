@@ -1,0 +1,293 @@
+/* ===========================
+   Background
+=========================== */
+
+.browse-page{
+
+    min-height:calc(100vh - 150px);
+
+    background:url("../assets/images/Login_bg.png") center center/cover no-repeat;
+
+    position:relative;
+
+}
+
+.browse-page::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(8px);
+
+    -webkit-backdrop-filter:blur(8px);
+
+}
+
+.browse-container{
+
+    position:relative;
+
+    z-index:2;
+
+    padding:60px 0;
+
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.browse-title{
+
+    color:white;
+
+    text-align:center;
+
+    font-size:2.5rem;
+
+    font-weight:700;
+
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+   Search
+=========================== */
+
+.search-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-bottom:45px;
+
+}
+
+.browse-search{
+
+    width:100%;
+
+    max-width:550px;
+
+    height:55px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    color:white;
+
+    padding:0 20px;
+
+    font-size:16px;
+
+}
+
+.browse-search::placeholder{
+
+    color:#ddd;
+
+}
+
+.browse-search:focus{
+
+    box-shadow:0 0 0 2px rgba(74,144,226,.4);
+
+}
+
+/* ===========================
+   User Card
+=========================== */
+
+.user-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(22px);
+
+    -webkit-backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:white;
+
+    height:100%;
+
+    transition:.35s;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.3);
+
+}
+
+.user-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#4A90E2;
+
+}
+
+/* ===========================
+   Avatar
+=========================== */
+
+.user-avatar{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#4A90E2,#3399FF);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin:0 auto 20px;
+
+}
+
+/* ===========================
+   Text
+=========================== */
+
+.user-name{
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.user-email{
+
+    color:#d8d8d8;
+
+    margin-bottom:20px;
+
+    word-break:break-word;
+
+}
+
+.user-info{
+
+    text-align:left;
+
+    margin-bottom:25px;
+
+}
+
+.user-info p{
+
+    color:#eee;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.profile-btn{
+
+    display:inline-block;
+
+    width:100%;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(90deg,#4A90E2,#3399FF);
+
+    transition:.3s;
+
+}
+
+.profile-btn:hover{
+
+    color:white;
+
+    transform:translateY(-2px);
+
+    background:linear-gradient(90deg,#5BA3F5,#4EA3FF);
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.browse-title{
+
+    font-size:2rem;
+
+}
+
+.user-card{
+
+    padding:25px;
+
+}
+
+}
+
+.browse-filters .browse-search { width: auto; max-width: none; padding: 0 16px; }
+
+/* Directory filters and member-card details */
+.browse-heading { max-width: 760px; margin: 0 auto 32px; text-align: center; }
+.browse-heading > span { color: #9ca9ff; font-size: .72rem; font-weight: 800; letter-spacing: .13em; }
+.browse-heading h1 { margin: 10px 0; color: #fff; font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; }
+.browse-heading p { margin: 0; color: #b9c4d7; }
+.browse-filters { display: grid; grid-template-columns: minmax(220px, 1fr) 190px 190px; gap: 12px; max-width: 920px; margin: 0 auto 16px; }
+.browse-search, .browse-select { display: flex; align-items: center; gap: 10px; height: 52px; border: 1px solid rgba(155, 173, 213, .25); border-radius: 13px; background: rgba(8, 15, 30, .75); color: #d7e0f2; padding: 0 15px; }
+.browse-search { max-width: none; width: auto; padding: 0 16px; }
+.browse-search input, .browse-select select { width: 100%; border: 0; outline: 0; background: transparent; color: inherit; font-size: .9rem; }
+.browse-search input::placeholder { color: #aeb9ca; }.browse-select select option { background: #101a2b; }
+.browse-result-count { max-width: 920px; margin: 0 auto 26px; color: #aeb9ca; font-size: .82rem; }
+.user-avatar img { width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+.user-avatar-wrap { position: relative; width: 80px; margin: 0 auto 20px; }.user-avatar-wrap .user-avatar { margin: 0; }.paid-user-badge { position: absolute; right: -30px; bottom: 0; display: inline-flex; align-items: center; gap: 4px; border: 1px solid #efc350; border-radius: 12px; background: #5b4212; color: #ffe18a; padding: 4px 7px; font-size: .62rem; font-weight: 800; box-shadow: 0 5px 12px #0006; }
+.user-location { display: flex; justify-content: center; align-items: center; gap: 7px; min-height: 22px; color: #b9c5d8; font-size: .84rem; }
+.premium-user-badge { display: inline-flex; align-items: center; gap: 4px; vertical-align: middle; border-radius: 10px; background: #5c4315; color: #ffe184; padding: 4px 7px; font-size: .62rem; font-weight: 800; }
+.user-meta { display: flex; justify-content: center; flex-wrap: wrap; gap: 7px; margin: 16px 0; }.user-meta span { border: 1px solid #3f4b61; border-radius: 12px; color: #cfd9ed; padding: 4px 9px; font-size: .7rem; font-weight: 700; }
+.user-skills { min-height: 77px; margin-bottom: 22px; text-align: left; }.user-skills small { color: #9ba9be; font-size: .64rem; font-weight: 800; letter-spacing: .08em; }.user-skills div { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }.user-skills span { border-radius: 6px; background: #293767; color: #dce4ff; padding: 4px 8px; font-size: .7rem; }
+.browse-feedback { display: grid; min-height: 180px; place-items: center; }.browse-feedback .profile-btn { max-width: 220px; }
+@media (max-width: 768px) { .browse-filters { grid-template-columns: 1fr; } }

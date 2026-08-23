@@ -1,0 +1,1 @@
+const router=require("express").Router(),protect=require("../middleware/authMiddleware"),c=require("../controllers/hiringController");router.get("/",protect,c.mine);router.put("/:id/respond",protect,c.respond);module.exports=router;

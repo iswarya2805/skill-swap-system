@@ -1,0 +1,167 @@
+.learning-page {
+  min-height: 80vh;
+  padding: 100px 20px;
+}
+
+.learning-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.learning-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.learning-heading span {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.learning-heading h1 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.learning-heading p {
+  color: #777;
+}
+
+.plan-form,
+.plan-card,
+.goals-card {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.plan-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.plan-form input,
+.plan-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.plan-form textarea {
+  min-height: 120px;
+}
+
+.plan-form button {
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+}
+
+.plan-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.plan-card p {
+  color: #777;
+}
+
+.progress-circle {
+  min-width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.goals-card h2 {
+  margin-top: 0;
+}
+
+.goal-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.goal-item input {
+  width: 20px;
+  height: 20px;
+}
+
+.goal-item h3 {
+  margin: 0;
+}
+
+.goal-item p {
+  color: #777;
+}
+
+.goal-completed h3 {
+  text-decoration: line-through;
+  color: #888;
+}
+
+@media (max-width: 600px) {
+  .plan-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}
+
+.goal-editor {
+  display: grid;
+  gap: 12px;
+}
+
+.goal-editor h3,
+.goal-editor p { margin: 0; }
+
+.goal-editor p,
+.completion-note { color: #777; font-size: 14px; }
+
+.goal-fields {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+.add-goal, .remove-goal {
+  width: fit-content;
+  background: #f1f1f1 !important;
+  color: #222 !important;
+}
+
+.goal-content { width: 100%; }
+
+.goal-video {
+  display: block;
+  width: min(100%, 560px);
+  aspect-ratio: 16 / 9;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 10px;
+}
+
+.goal-uploaded-video { display: block; width: min(100%, 560px); margin-top: 14px; border-radius: 10px; background: #090d17; }.goal-notes { display: grid; gap: 7px; margin-top: 14px; }.goal-notes b { color: #24334e; }.goal-notes a { color: #365fbe; font-weight: 700; }.goal-material-uploader { margin-top: 17px; border-top: 1px solid #e4e8ef; padding-top: 15px; }.goal-material-uploader > p { margin: 0 0 10px; color: #53647e; font-size: .78rem; font-weight: 700; }.material-upload-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 10px; }.material-upload-card { display: flex; align-items: center; gap: 10px; position: relative; border: 1px dashed #86a2d7; border-radius: 11px; background: #f7faff; color: #3567b8; padding: 12px; cursor: pointer; transition: .2s; }.material-upload-card:hover { border-color: #437ce0; background: #edf4ff; transform: translateY(-1px); }.material-upload-card > svg:first-child { font-size: 1.35rem; }.material-upload-card span { display: grid; gap: 2px; }.material-upload-card b { color: #263a5c; font-size: .82rem; }.material-upload-card small { color: #71809a; font-size: .65rem; }.material-upload-icon { margin-left: auto; font-size: .78rem; }.material-upload-card input { position: absolute; width: 1px; height: 1px; opacity: 0; }.material-upload-card.disabled { pointer-events: none; opacity: .55; }.uploading-material, .material-message { display: block; margin-top: 10px; color: #24775e; font-size: .8rem; font-weight: 700; }.material-message { margin: 18px 0 0; } @media (max-width: 520px) { .material-upload-actions { grid-template-columns: 1fr; } }

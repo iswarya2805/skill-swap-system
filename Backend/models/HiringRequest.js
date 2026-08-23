@@ -1,0 +1,2 @@
+const mongoose = require("mongoose");
+module.exports = mongoose.model("HiringRequest",new mongoose.Schema({ company:{type:mongoose.Schema.Types.ObjectId,ref:"Company",required:true}, user:{type:mongoose.Schema.Types.ObjectId,ref:"User",required:true}, opportunity:{type:mongoose.Schema.Types.ObjectId,ref:"Opportunity",required:true}, message:{type:String,default:""}, status:{type:String,enum:["pending","accepted","rejected"],default:"pending"} },{timestamps:true}));

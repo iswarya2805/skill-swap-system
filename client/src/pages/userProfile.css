@@ -1,0 +1,135 @@
+/* Background */
+
+.profile-page{
+    min-height:calc(100vh - 150px);
+    background:url("../assets/images/Login_bg.png") center center/cover no-repeat;
+    position:relative;
+}
+
+.profile-page::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+}
+
+.profile-container{
+    position:relative;
+    z-index:2;
+    padding:60px 0;
+}
+
+/* Glass Card */
+
+.profile-card{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(25px);
+    -webkit-backdrop-filter:blur(25px);
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:20px;
+    padding:35px;
+    color:white;
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+.my-profile-image {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.9);
+  margin-bottom: 15px;
+}
+
+/* Avatar */
+
+.profile-avatar{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#4A90E2,#3399FF);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0 auto 20px;
+    color:white;
+    font-size:38px;
+    font-weight:700;
+}
+
+.profile-paid-badge { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; border: 1px solid #e5bd4e; border-radius: 13px; background: #5a4215; color: #ffe28b; padding: 5px 8px; font-size: .65rem; font-weight: 800; }
+.completed-skills-profile { margin-top: 24px; border-top: 1px solid rgba(130, 157, 214, .25); padding-top: 18px; text-align: left; }.completed-skills-profile h3 { margin: 0 0 10px; color: #dce7ff; font-size: 1rem; }.completed-skills-profile > div { display: flex; flex-wrap: wrap; gap: 8px; }.completed-skills-profile span { border: 1px solid #3f7b6a; border-radius: 15px; background: #153d38; color: #a7f1d5; padding: 5px 9px; font-size: .72rem; font-weight: 700; }.completed-skills-profile p { margin: 0; color: #aebbd0; font-size: .84rem; }
+.paid-skill-preview { margin-top: 26px; border: 1px solid #5b5bbc; border-radius: 16px; background: linear-gradient(120deg, #1d2255, #172947); padding: 20px; text-align: left; }.paid-skill-preview > span { display: flex; align-items: center; gap: 7px; color: #ffd96b; font-size: .7rem; font-weight: 800; letter-spacing: .07em; }.paid-skill-preview h3 { margin: 10px 0 6px; color: #fff; font-size: 1.15rem; }.paid-skill-preview p { margin: 0 0 12px; color: #c5d0e7; line-height: 1.5; }.paid-skill-preview b { color: #93b5ff; }
+.paid-modal-backdrop { position: fixed; z-index: 3000; display: grid; place-items: center; padding: 20px; background: rgba(2, 6, 17, .8); backdrop-filter: blur(7px); inset: 0; }.paid-modal { position: relative; width: min(100%, 480px); border: 1px solid #4e5aa5; border-radius: 24px; background: linear-gradient(145deg, #18224a, #0d162b); color: #fff; padding: 37px; text-align: center; box-shadow: 0 25px 70px #000a; }.paid-modal-close { position: absolute; top: 17px; right: 17px; border: 0; background: transparent; color: #c7d0e2; font-size: 1.1rem; cursor: pointer; }.paid-modal-icon { color: #ffd45c; font-size: 2rem; }.paid-modal > span { display: block; margin-top: 12px; color: #aab3ff; font-size: .68rem; font-weight: 800; letter-spacing: .1em; }.paid-modal h2 { margin: 13px 0 10px; font-size: 1.65rem; font-weight: 800; }.paid-modal > p { color: #c2cce2; line-height: 1.55; }.paid-modal-price { margin: 20px 0; border-radius: 14px; background: #0b1225; padding: 15px; }.paid-modal-price small { display: block; color: #aab6d2; font-size: .65rem; font-weight: 800; }.paid-modal-price b { color: #fff; font-size: 2rem; }.paid-modal-pay { width: 100%; border: 0; border-radius: 24px; background: linear-gradient(90deg, #5849ee, #3287f4); color: #fff; padding: 13px; font-weight: 800; cursor: pointer; }.paid-modal-pay:disabled { cursor: wait; opacity: .7; }.paid-modal-message { margin: 14px 0 0 !important; color: #b9d0ff !important; font-size: .8rem; }
+.profile-name{
+    text-align:center;
+    margin-bottom:30px;
+    font-weight:700;
+}
+
+.form-title{
+    text-align:center;
+    margin-bottom:30px;
+    color:white;
+}
+
+/* Inputs */
+
+.profile-input{
+    width:100%;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.15);
+    color:white;
+    padding:14px 18px;
+}
+
+.profile-input::placeholder{
+    color:#ddd;
+}
+
+.profile-input:focus{
+    outline:none;
+    box-shadow:0 0 0 2px rgba(74,144,226,.4);
+    background:rgba(255,255,255,.18);
+}
+
+textarea.profile-input{
+    resize:none;
+}
+
+.form-label{
+    color:white;
+    margin-bottom:8px;
+}
+
+/* Button */
+
+.profile-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    color:white;
+    font-weight:600;
+    background:linear-gradient(90deg,#4A90E2,#3399FF);
+    transition:.3s;
+}
+
+.profile-btn:hover{
+    transform:translateY(-2px);
+    background:linear-gradient(90deg,#5BA3F5,#4EA3FF);
+}
+
+@media(max-width:768px){
+
+.profile-card{
+    padding:25px;
+}
+
+.profile-name{
+    font-size:1.8rem;
+}
+
+}

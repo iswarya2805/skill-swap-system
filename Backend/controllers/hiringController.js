@@ -1,0 +1,3 @@
+const HiringRequest=require("../models/HiringRequest");
+exports.mine=async(req,res)=>res.json(await HiringRequest.find({user:req.user._id}).populate("company","name logo industry location website").populate("opportunity","title requiredSkills location workMode employmentType").sort({createdAt:-1}));
+exports.respond=async(req,res)=>{const request=await HiringRequest.findOne({_id:req.params.id,user:req.user._id});if(!request)return res.status(404).json({message:"Hiring request not found."});if(!["accepted","rejected"].includes(req.body.status))return res.status(400).json({message:"Choose accepted or rejected."});request.status=req.body.status;await request.save();res.json({message:`Hiring request ${request.status}.`,request});};

@@ -1,0 +1,2 @@
+const mongoose = require("mongoose");
+module.exports = mongoose.model("Opportunity",new mongoose.Schema({ company:{type:mongoose.Schema.Types.ObjectId,ref:"Company",required:true}, title:{type:String,required:true}, location:String, workMode:{type:String,default:"Remote"}, employmentType:{type:String,default:"Full-time"}, requiredSkills:[String], experience:String, description:String, status:{type:String,enum:["draft","published","closed"],default:"draft"} },{timestamps:true}));

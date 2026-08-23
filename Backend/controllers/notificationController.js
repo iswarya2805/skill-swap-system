@@ -1,0 +1,3 @@
+const Notification = require("../models/Notification");
+exports.getMyNotifications = async (req, res) => { try { res.json(await Notification.find({ user: req.user._id }).sort({ createdAt: -1 }).limit(50)); } catch (error) { res.status(500).json({ message: error.message }); } };
+exports.markRead = async (req, res) => { try { const notification = await Notification.findOneAndUpdate({ _id: req.params.id, user: req.user._id }, { isRead: true }, { new: true }); if (!notification) return res.status(404).json({ message: "Notification not found." }); res.json(notification); } catch (error) { res.status(500).json({ message: error.message }); } };

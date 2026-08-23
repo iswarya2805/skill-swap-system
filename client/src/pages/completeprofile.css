@@ -1,0 +1,403 @@
+/* ===========================
+   Background
+=========================== */
+
+.complete-page {
+    min-height: calc(100vh - 150px);
+    background: url("../assets/images/Login_bg.png") center center/cover no-repeat;
+    position: relative;
+}
+
+.complete-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.complete-container {
+    position: relative;
+    z-index: 2;
+    padding: 60px 0;
+}
+
+/* ===========================
+   Glass Card
+=========================== */
+
+.complete-card {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    background: rgba(255, 255, 255, .05);
+
+    backdrop-filter: blur(25px);
+
+    -webkit-backdrop-filter: blur(25px);
+
+    border: 1px solid rgba(255, 255, 255, .18);
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    color: white;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .35);
+
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.complete-title {
+
+    text-align: center;
+
+    font-size: 2.3rem;
+
+    font-weight: 700;
+
+    margin-bottom: 35px;
+
+}
+
+/* ===========================
+   Image Preview
+=========================== */
+
+.image-preview {
+
+    width: 130px;
+
+    height: 130px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    margin: auto;
+
+    border: 3px solid rgba(255, 255, 255, .2);
+
+    background: rgba(255, 255, 255, .08);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 55px;
+
+}
+
+.image-preview img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+/* ===========================
+   Labels
+=========================== */
+
+.complete-card label {
+
+    color: white;
+
+    margin-bottom: 8px;
+
+    font-weight: 500;
+
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+.complete-input {
+
+    width: 100%;
+
+    min-height: 52px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, .15);
+
+    color: white;
+
+    padding: 12px 18px;
+
+    outline: none;
+
+}
+
+.complete-input:focus {
+
+    background: rgba(255, 255, 255, .2);
+
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, .4);
+
+}
+
+.complete-input::placeholder {
+
+    color: #ddd;
+
+}
+
+textarea.complete-input {
+
+    resize: none;
+
+}
+
+/* ===========================
+   Select
+=========================== */
+
+select.complete-input {
+
+    cursor: pointer;
+
+}
+
+select.complete-input option {
+
+    color: black;
+
+}
+
+/* ===========================
+   Skill Chips
+=========================== */
+
+.chips {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+.chip {
+
+    display: flex;
+
+    align-items: center;
+
+    background: linear-gradient(90deg, #4A90E2, #3399FF);
+
+    color: white;
+
+    padding: 8px 14px;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+
+}
+
+.chip button {
+
+    border: none;
+
+    background: none;
+
+    color: white;
+
+    margin-left: 10px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    line-height: 1;
+
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.complete-btn {
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    height: 52px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    color: white;
+
+    background: linear-gradient(90deg, #4A90E2, #3399FF);
+
+    transition: .3s;
+
+}
+
+.complete-btn:hover {
+
+    transform: translateY(-2px);
+
+    background: linear-gradient(90deg, #5BA3F5, #4EA3FF);
+
+}
+
+/* ===========================
+   File Input
+=========================== */
+
+input[type="file"] {
+
+    background: rgba(255, 255, 255, .15) !important;
+
+    color: white !important;
+
+    border: none !important;
+
+}
+
+input[type="file"]::-webkit-file-upload-button {
+
+    border: none;
+
+    background: #4A90E2;
+
+    color: white;
+
+    padding: 8px 16px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    margin-right: 10px;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px) {
+
+    .complete-card {
+
+        padding: 25px;
+
+        margin: 20px;
+
+    }
+
+    .complete-title {
+
+        font-size: 2rem;
+
+    }
+
+    .image-preview {
+
+        width: 110px;
+
+        height: 110px;
+
+    }
+
+}
+
+.other-skill-input { display: flex; gap: 9px; margin-top: 10px; }.other-skill-input input { flex: 1; }.other-skill-input button { border: 0; border-radius: 9px; background: #5069df; color: #fff; padding: 0 15px; font-weight: 700; }
+
+.profile-progress {
+    margin: -8px 0 30px;
+    border: 1px solid rgba(120, 151, 221, .25);
+    border-radius: 14px;
+    background: rgba(27, 41, 75, .38);
+    padding: 14px 16px;
+}
+
+.profile-progress-copy {
+    display: flex;
+    justify-content: space-between;
+    color: #dbe6ff;
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+.profile-progress-copy b {
+    color: #8eabff;
+}
+
+.profile-progress-track {
+    height: 7px;
+    margin: 9px 0 7px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #26324c;
+}
+
+.profile-progress-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #5a61f1, #35b8f2);
+    transition: width .25s ease;
+}
+
+.profile-progress p {
+    margin: 0;
+    color: #b5c3dc;
+    font-size: .75rem;
+}
+
+.profile-form-message {
+    margin: 0 0 15px;
+    border-radius: 10px;
+    background: rgba(251, 146, 60, .15);
+    color: #fed7aa;
+    padding: 10px 12px;
+    font-size: .82rem;
+}
+
+.profile-form-message.success {
+    background: rgba(52, 211, 153, .15);
+    color: #a7f3d0;
+}
+
+.complete-btn:disabled {
+    cursor: wait;
+    opacity: .7;
+}
+
+@media (max-width: 480px) {
+    .complete-card { margin: 12px; padding: 20px 15px; }
+    .complete-container { padding: 22px 0; }
+    .other-skill-input { align-items: stretch; flex-direction: column; }
+    .other-skill-input button { min-height: 42px; }
+    .chips { gap: 7px; }
+}

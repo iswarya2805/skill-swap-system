@@ -1,0 +1,7 @@
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { FaBookOpen, FaFileUpload, FaUsers, FaVideo } from "react-icons/fa";
+import tutorApi from "../services/tutorApi";
+import "./tutor.css";
+function TutorDashboard() { const [stats, setStats] = useState(null); const [error, setError] = useState(""); useEffect(() => { tutorApi.get("/tutors/dashboard").then(({ data }) => setStats(data)).catch((e) => setError(e.response?.data?.message || "Unable to load tutor dashboard.")); }, []); return <main className="tutor-panel-page"><header className="tutor-panel-header"><div><span>TUTOR DASHBOARD</span><h1>Teaching overview</h1><p>Your course, learner, live-session, and resource totals.</p></div></header>{error ? <p className="tutor-message">{error}</p> : !stats ? <p className="tutor-message">Loading dashboard…</p> : <><section className="tutor-stat-grid"><div><FaBookOpen /><b>{stats.sessions}</b><span>Courses</span></div><div><FaUsers /><b>{stats.learners}</b><span>Enrolled learners</span></div><div><FaVideo /><b>{stats.liveSessions}</b><span>Live sessions</span></div><div><FaFileUpload /><b>{stats.resources}</b><span>Notes & videos</span></div></section><section className="tutor-dashboard-actions"><Link to="/tutor/panel">Create / Upload Course</Link><Link to="/tutor/learners">View Enrolled Learners</Link><Link to="/tutor/live-sessions">Manage Live Sessions</Link></section></>}</main>; }
+export default TutorDashboard;
